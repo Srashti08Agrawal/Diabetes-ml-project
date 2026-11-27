@@ -7,3 +7,5 @@ __pycache__/
 logs/
 mlflow.db
 mlartifacts/
+# Dataset
+diabetes+130-us+hospitals+for+years+1999-2008/
