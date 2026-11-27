@@ -1,0 +1,1 @@
+{"threshold": 0.55, "test_roc_auc": 0.6747195556454498, "test_pr_auc": 0.23776980703695655, "test_recall": 0.4532085561497326, "test_precision": 0.2116985845129059, "test_pct_flagged": 24.29575684013554}
